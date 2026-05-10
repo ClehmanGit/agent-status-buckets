@@ -1,0 +1,37 @@
+{
+  "name": "agent-status-buckets",
+  "version": "1.0.0",
+  "description": "Project a noisy agent event stream onto a small, stable, human-meaningful state space. Pluggable classifier, opinionated state machine, rich transitions.",
+  "type": "module",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "keywords": [
+    "ai-agents",
+    "llm",
+    "streaming",
+    "sse",
+    "status",
+    "ux",
+    "state-machine",
+    "agent-ui"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "sideEffects": false
+}
